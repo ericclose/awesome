@@ -1,0 +1,54 @@
+[project]
+site_url = "https://ericclose.github.io/awesome/"
+site_name = "Awesome"
+site_description = "精选开源与实用工具清单"
+repo_url = "https://github.com/ericclose/awesome"
+repo_name = "ericclose/awesome"
+edit_uri = "edit/main/docs/"
+
+nav = [
+  { "Awesome" = "index.md" },
+]
+
+extra_css = ["stylesheets/extra.css"]
+extra_javascript = ["javascripts/projects.js"]
+
+[project.theme]
+custom_dir = "overrides"
+language = "zh"
+features = [
+  "content.action.edit",
+  "content.code.copy",
+  "content.code.select",
+  "content.tooltips",
+  "navigation.instant",
+  "navigation.instant.prefetch",
+  "navigation.top",
+]
+
+[project.theme.icon]
+logo = "lucide/sparkles"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "切换到浅色模式"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "切换到深色模式"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "跟随系统主题"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/ericclose/awesome"
+
+[project.plugins.search]
+enabled = false

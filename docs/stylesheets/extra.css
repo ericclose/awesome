@@ -1,0 +1,115 @@
+.aw-toolbar {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: start;
+  gap: 0.6rem 0.75rem;
+  margin: 1rem 0 1.25rem;
+  padding: 0.85rem 1rem;
+  box-sizing: border-box;
+  border-radius: 0.5rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  background: var(--md-code-bg-color);
+}
+.aw-toolbar-divider { grid-column: 1 / -1; height: 1px; background: var(--md-default-fg-color--lightest); }
+.aw-filter-label { font-size: 0.74rem; font-weight: 600; color: var(--md-default-fg-color--light); line-height: 1.85rem; white-space: nowrap; }
+.aw-chip-group { display: flex; flex-wrap: wrap; align-items: center; gap: 0.38rem; min-width: 0; }
+.aw-search-bar { grid-column: 1 / -1; display: flex; align-items: center; gap: 0.75rem; min-width: 0; }
+.aw-search-input {
+  flex: 1 1 0; width: 0; min-width: 0; height: 2rem; padding: 0 0.8rem; border-radius: 999px;
+  border: 1px solid var(--md-default-fg-color--lightest); background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color); font-size: 0.76rem; outline: none; transition: border-color 0.15s;
+}
+.aw-search-input:focus { border-color: var(--md-accent-fg-color); }
+.aw-count { font-size: 0.74rem; color: var(--md-default-fg-color--light); white-space: nowrap; flex-shrink: 0; }
+
+.aw-chip, .aw-cat-badge, .aw-plat-badge {
+  display: inline-flex; align-items: center; cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, background-color 0.15s;
+}
+.aw-chip {
+  gap: 0.32rem; height: 1.85rem; padding: 0 0.65rem; border-radius: 999px;
+  border: 1px solid var(--md-default-fg-color--lightest); background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color); font-size: 0.74rem; line-height: 1;
+}
+.aw-chip:hover, .aw-cat-badge:hover, .aw-cat-badge.is-highlighted {
+  border-color: var(--md-accent-fg-color); color: var(--md-accent-fg-color);
+}
+.aw-chip.is-active {
+  background: var(--md-accent-fg-color); border-color: var(--md-accent-fg-color); color: var(--md-accent-bg-color);
+}
+.aw-chip .twemoji { display: inline-flex; align-items: center; height: 1em; }
+.aw-chip svg { width: 0.95em; height: 0.95em; fill: currentColor; }
+
+.aw-table-wrap { overflow-x: auto; }
+.aw-table { width: 100%; min-width: 46rem; border-collapse: collapse; font-size: 0.78rem; table-layout: fixed; }
+.aw-table th, .aw-table td {
+  padding: 0.65rem 0.75rem; border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  text-align: left; vertical-align: top;
+}
+.aw-table thead th { font-weight: 600; white-space: nowrap; border-bottom-width: 2px; }
+.aw-table thead th:nth-child(1) { width: 11.5rem; }
+.aw-table thead th:nth-child(2) { width: 11rem; }
+.aw-table thead th:nth-child(3) { width: 8.5rem; }
+.aw-table tbody tr.aw-row:hover { background: var(--md-default-fg-color--lightest); }
+.aw-col-name { font-weight: 600; word-break: break-word; }
+.aw-col-plats, .aw-col-meta { white-space: nowrap; }
+.aw-col-desc { min-width: 0; }
+
+.md-typeset .aw-summary { margin: 0; line-height: 1.55; }
+.aw-details { margin-top: 0.45rem; }
+.md-typeset .aw-details details { margin: 0; font-size: 0.74rem; }
+.md-typeset .aw-details details > summary { margin-top: 0.45rem; margin-bottom: 0.45rem; }
+.md-typeset .aw-details details[open] > summary { margin-bottom: 0.65rem; }
+.aw-details pre { max-width: 100%; overflow-x: auto; }
+
+.aw-plat-list { display: inline-flex; flex-wrap: nowrap; align-items: center; gap: 0.32rem; }
+.aw-plat-badge {
+  justify-content: center; width: 1.65rem; height: 1.65rem; padding: 0; flex-shrink: 0;
+  border-radius: 0.35rem; border: 1px solid transparent; background: var(--md-code-bg-color);
+  color: var(--md-default-fg-color--light);
+}
+.aw-plat-badge:hover, .aw-plat-badge.is-highlighted {
+  color: var(--md-accent-fg-color); border-color: var(--md-accent-fg-color); background: var(--md-default-bg-color);
+}
+.aw-plat-badge svg { width: 1.05em; height: 1.05em; fill: currentColor; }
+
+.aw-meta-badges { display: inline-flex; align-items: center; gap: 0.35rem; }
+.aw-cat-badge {
+  padding: 0.14rem 0.5rem; border-radius: 999px; font-size: 0.7rem; font-weight: 500;
+  border: 1px solid var(--md-default-fg-color--lightest); background: var(--md-code-bg-color);
+  color: var(--md-default-fg-color--light);
+}
+.aw-license-badge {
+  display: inline-flex; align-items: center; gap: 0.32rem; padding: 0.14rem 0.5rem;
+  border-radius: 999px; font-size: 0.7rem; font-weight: 500; white-space: nowrap;
+}
+.aw-license-badge::before { content: ""; width: 0.4rem; height: 0.4rem; border-radius: 50%; background: currentColor; }
+.aw-license-open { color: #16a34a; background: rgba(22, 163, 74, 0.12); }
+.aw-license-closed { color: #d97706; background: rgba(217, 119, 6, 0.14); }
+[data-md-color-scheme="slate"] .aw-license-open { color: #4ade80; background: rgba(74, 222, 128, 0.14); }
+[data-md-color-scheme="slate"] .aw-license-closed { color: #fbbf24; background: rgba(251, 191, 36, 0.16); }
+
+.aw-empty-row td { text-align: center; padding: 1.5rem 0.75rem; color: var(--md-default-fg-color--light); }
+.aw-table .aw-hidden { display: none; }
+
+@media (max-width: 960px) {
+  .aw-toolbar { grid-template-columns: minmax(0, 1fr); gap: 0.4rem; padding: 0.75rem; }
+  .aw-search-bar { gap: 0.5rem; }
+  .aw-toolbar-divider { margin: 0.2rem 0; }
+  .aw-filter-label { line-height: 1.2; }
+  .aw-table-wrap { overflow-x: visible; }
+  .aw-table, .aw-table tbody, .aw-empty-row, .aw-empty-row td { display: block; width: 100%; min-width: 0; }
+  .aw-table thead { display: none; }
+  .aw-row {
+    display: grid; grid-template-columns: 1fr auto; gap: 0.45rem 0.5rem; align-items: center;
+    grid-template-areas: "name meta" "plats plats" "desc desc";
+    padding: 0.8rem 0.25rem; border-bottom: 1px solid var(--md-default-fg-color--lightest);
+    content-visibility: auto; contain-intrinsic-size: auto 120px;
+  }
+  .aw-row td { display: block; padding: 0; border: none; }
+  .aw-row .aw-col-name { grid-area: name; white-space: normal; word-break: break-word; font-size: 0.86rem; }
+  .aw-row .aw-col-meta { grid-area: meta; justify-self: end; }
+  .aw-row .aw-col-plats { grid-area: plats; white-space: normal; }
+  .aw-row .aw-plat-list { flex-wrap: wrap; }
+  .aw-row .aw-col-desc { grid-area: desc; width: auto; min-width: 0; }
+}

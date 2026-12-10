@@ -1,0 +1,5 @@
+[package]
+name = "awesome-gen"
+version = "0.1.0"
+edition = "2024"
+description = "Validates data/projects.toml and generates Zensical docs/index.md"
