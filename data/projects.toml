@@ -1,0 +1,541 @@
+# Awesome Project List - Single Source of Truth
+# Rendered into docs/index.md by the Rust generator (`cargo run --release`).
+#
+# Entry fields:
+#   name:      Display name (unique, case-insensitive)
+#   url:       Repository, release, or official URL (unique, http/https)
+#   category:  Category ID defined in [[categories]]
+#   license:   "open_source" | "closed_source" (explicitly required)
+#   platforms: Non-empty list of platform IDs defined in [[platforms]]
+#   summary:   Short description shown in the table
+#   details:   (optional) Rich Markdown details rendered inside a native collapsible Zensical details block
+
+[[platforms]]
+id = "android"
+title = "Android"
+icon = ":fontawesome-brands-android:"
+
+[[platforms]]
+id = "browser"
+title = "Browser"
+icon = ":lucide-globe:"
+
+[[platforms]]
+id = "ios"
+title = "iOS"
+icon = ":material-apple-ios:"
+
+[[platforms]]
+id = "linux"
+title = "Linux"
+icon = ":fontawesome-brands-linux:"
+
+[[platforms]]
+id = "macos"
+title = "macOS"
+icon = ":fontawesome-brands-apple:"
+
+[[platforms]]
+id = "windows"
+title = "Windows"
+icon = ":fontawesome-brands-windows:"
+
+[[categories]]
+id = "android"
+title = "Android"
+
+[[categories]]
+id = "browser"
+title = "浏览器扩展"
+
+[[categories]]
+id = "cli"
+title = "命令行工具"
+
+[[categories]]
+id = "media"
+title = "媒体与下载"
+
+[[categories]]
+id = "security"
+title = "密码与验证"
+
+[[categories]]
+id = "tools"
+title = "通用工具"
+
+# ---------------------------------------------------------------------------
+# Projects (alphabetically sorted by name)
+# ---------------------------------------------------------------------------
+
+[[projects]]
+name = "AB Download Manager"
+url = "https://github.com/amir1376/ab-download-manager/releases/latest"
+category = "media"
+license = "open_source"
+platforms = ["windows", "macos", "linux"]
+summary = "现代化下载管理器，旨在提高下载速度与组织效率。"
+details = """
+> AB Download Manager is a desktop app which lets you manage and organize your download files better than before.
+"""
+
+[[projects]]
+name = "ADB"
+url = "https://developer.android.com/studio/releases/platform-tools#downloads"
+category = "android"
+license = "open_source"
+platforms = ["windows", "macos", "linux"]
+summary = "Android 调试桥，系统开发与维护必备工具。"
+details = """
+> Android SDK Platform-Tools is a component for the Android SDK. It includes tools that interface with the Android platform, primarily [`adb`](https://developer.android.com/studio/command-line/adb) and [`fastboot`](https://android.googlesource.com/platform/system/core/+/master/fastboot/#fastboot).
+"""
+
+[[projects]]
+name = "AuroraStore"
+url = "https://gitlab.com/AuroraOSS/AuroraStore"
+category = "android"
+license = "open_source"
+platforms = ["android"]
+summary = "Google Play 商店的匿名开源客户端。"
+details = """
+> Aurora Store enables you to search and download apps from the official Google Play store. You can check app descriptions, screenshots, updates, reviews, and download the APK directly from Google Play to your device.
+"""
+
+[[projects]]
+name = "Barcode Scanner"
+url = "https://gitlab.com/Atharok/BarcodeScanner"
+category = "android"
+license = "open_source"
+platforms = ["android"]
+summary = "尊重隐私的开源条码/二维码扫描与生成器。"
+details = """
+> Barcode Scanner is a free and open-source app that allows you to read and generate barcodes. This app respects your privacy. It does not contain any trackers and does not collect any data.
+"""
+
+[[projects]]
+name = "BBDown"
+url = "https://github.com/nilaoda/BBDown/releases/latest"
+category = "media"
+license = "open_source"
+platforms = ["windows", "macos", "linux"]
+summary = "功能强大的命令行式哔哩哔哩下载器。"
+details = """
+> 一款命令行式哔哩哔哩下载器. Bilibili Downloader.
+
+command demo:
+
+```batch
+BBDown --encoding-priority hevc -mt --work-dir "D:\\Downloads" -p 1 "BV1rG411j7u9"
+```
+"""
+
+[[projects]]
+name = "Bili.Uwp"
+url = "https://github.com/Richasy/Bili.Uwp/releases/latest"
+category = "media"
+license = "open_source"
+platforms = ["windows"]
+summary = "专为 Windows 10/11 设计的第三方原生 B 站应用。"
+details = """
+> 哔哩 是一款 哔哩哔哩 的第三方应用，使用 UWP 框架开发，是原生的 Windows 应用，支持 Windows 10/11 桌面系统以及版本号在 22000 以上的 XBOX。主打设计和易用性。
+>
+> 将链接 `ms-windows-store://pdp/?productid=9mvn4nslt150` 复制到浏览器地址栏打开，从 Microsoft Store 下载。
+"""
+
+[[projects]]
+name = "Bitwarden"
+url = "https://github.com/bitwarden"
+category = "security"
+license = "open_source"
+platforms = ["windows", "macos", "linux", "android", "ios"]
+summary = "全平台同步的开源密码管理器。"
+details = """
+> Bitwarden Password Manager enables businesses and individuals to protect their online data in the face of rising cybercrime threats. Use Bitwarden Password Manager to generate strong, unique passwords for every account you use online.
+"""
+
+[[projects]]
+name = "Breezy Weather"
+url = "https://github.com/breezy-weather/breezy-weather/releases/latest"
+category = "android"
+license = "open_source"
+platforms = ["android"]
+summary = "基于 Material Design 的强大开源天气应用。"
+details = """
+> Breezy Weather is a free and open-source Android weather app, forked from Geometric Weather, adding new features, sources, modernizing code, fixing bugs, updating dependencies for security reasons, etc., while keep having a smooth user and developer experience in mind.
+"""
+
+[[projects]]
+name = "Caesium Image Compressor"
+url = "https://github.com/Lymphatus/caesium-image-compressor/releases/latest"
+category = "tools"
+license = "open_source"
+platforms = ["windows", "macos", "linux"]
+summary = "开源图片压缩工具，支持 JPG、PNG、WebP 与 TIFF 格式。"
+details = """
+> Caesium is an image compression software that helps you store, send and share digital pictures, supporting JPG, PNG, WebP and TIFF formats. You can quickly reduce the file size (and resolution, if you want) by preserving the overall quality of the image.
+"""
+
+[[projects]]
+name = "Captura"
+url = "https://github.com/MathewSachin/Captura/releases/latest"
+category = "media"
+license = "open_source"
+platforms = ["windows"]
+summary = "Windows 开源录屏工具，支持录制屏幕、摄像头、音频与键鼠操作。"
+details = """
+> Capture Screen, WebCam, Audio, Cursor, Mouse Clicks and Keystrokes.
+"""
+
+[[projects]]
+name = "CloudflareSpeedTest"
+url = "https://github.com/XIU2/CloudflareSpeedTest"
+category = "cli"
+license = "open_source"
+platforms = ["windows", "macos", "linux"]
+summary = "测试 Cloudflare CDN 延迟与速度的命令行优选 IP 工具。"
+details = """
+demo:
+
+```batch
+@echo off
+
+cfst.exe -f "%~dp0ip.txt" -dn 20 -o "" -sl 1 -tl 300
+
+PAUSE
+```
+"""
+
+[[projects]]
+name = "copy-partitions-20220613-signed.zip"
+url = "https://mirrorbits.lineageos.org/tools/copy-partitions-20220613-signed.zip"
+category = "android"
+license = "open_source"
+platforms = ["android"]
+summary = "A/B 分区同步工具，刷机前确保两个槽位固件分区一致。"
+details = """
+> **Ensuring all firmware partitions are consistent**
+>
+> NOTE: The steps below only need to be run once per device.
+>
+> In some cases, the inactive slot can be unpopulated or contain much older firmware than the active slot, leading to various issues including a potential hard-brick. We can ensure none of that will happen by copying the contents of the active slot to the inactive slot.
+"""
+
+[[projects]]
+name = "CPDT"
+url = "https://github.com/maxim-saplin/CrossPlatformDiskTest/releases/latest"
+category = "tools"
+license = "open_source"
+platforms = ["windows", "macos", "android"]
+summary = "跨平台存储性能测试工具（SSD/RAM）。"
+details = """
+> Measuring storage performance (SSD, HDD, USB Flash etc.) and RAM speed across Windows, macOS and Android devices. Random and sequential throughput (read/write operations) is calculated in MB/s and can be compared in consistent and reliable manner between mobile and desktop platforms and devices.
+"""
+
+[[projects]]
+name = "DBeaver"
+url = "https://github.com/dbeaver/dbeaver/releases/latest"
+category = "tools"
+license = "open_source"
+platforms = ["windows", "macos", "linux"]
+summary = "通用的多平台数据库管理工具，支持所有 JDBC 数据库。"
+details = """
+> Free multi-platform database tool for developers, SQL programmers, database administrators and analysts. Supports any database which has JDBC driver (which basically means - ANY database).
+"""
+
+[[projects]]
+name = "Disk Drill"
+url = "https://www.cleverfiles.com/"
+category = "tools"
+license = "closed_source"
+platforms = ["windows", "macos"]
+summary = "高级数据恢复软件，支持 iOS/Android 设备数据提取。"
+details = """
+> Restore Data on Any Internal or External Storage Device, iOS, iPadOS, and Android.
+"""
+
+[[projects]]
+name = "Easy Watermark"
+url = "https://github.com/rosuH/EasyWatermark/releases/latest"
+category = "android"
+license = "open_source"
+platforms = ["android"]
+summary = "离线、安全的照片加水印工具，保护敏感隐私。"
+details = """
+> Securely, easily add a watermark to your sensitive photos. To prevent them from being leaked or exploited by the BAD GUY.
+"""
+
+[[projects]]
+name = "Ente Auth"
+url = "https://github.com/ente-io/ente/releases/latest"
+category = "security"
+license = "open_source"
+platforms = ["windows", "macos", "android", "ios"]
+summary = "端到端加密的 2FA 二步验证工具（Authy 替代）。"
+details = """
+> Ente is a service that provides a fully open source, end-to-end encrypted platform for you to store your data in the cloud without needing to trust the service provider. On top of this platform, we have built two apps so far: Ente Photos (an alternative to Apple and Google Photos) and Ente Auth (a 2FA alternative to the deprecated Authy).
+"""
+
+[[projects]]
+name = "LibChecker"
+url = "https://github.com/LibChecker/LibChecker/releases/latest"
+category = "android"
+license = "open_source"
+platforms = ["android"]
+summary = "查看应用使用的第三方库、架构（64/32位）的利器。"
+details = """
+> This app is used to view the third-party libraries used by applications in your device. It can view the ABI architecture of the application's native library (in general, whether the application is 64-bit or 32-bit). It can also view well-known libraries marked by The [Rule Repository](https://github.com/LibChecker/LibChecker-Rules), and can even sort and view them according to the number of libraries references.
+"""
+
+[[projects]]
+name = "LocalSend"
+url = "https://github.com/localsend/localsend/releases/latest"
+category = "tools"
+license = "open_source"
+platforms = ["windows", "macos", "linux", "android", "ios"]
+summary = "跨平台的 AirDrop 开源替代方案，支持局域网互传。"
+details = """
+> LocalSend is a free, open-source app that allows you to securely share files and messages with nearby devices over your local network without needing an internet connection.
+"""
+
+[[projects]]
+name = "Magisk"
+url = "https://github.com/topjohnwu/Magisk/releases/latest"
+category = "android"
+license = "open_source"
+platforms = ["android"]
+summary = "Android 端的 Root 权限管理与模块化框架。"
+details = """
+> Magisk is a suite of open source software for customizing Android, supporting devices higher than Android 5.0.
+> Some highlight features:
+>
+> * MagiskSU: Provide root access for applications
+> * Magisk Modules: Modify read-only partitions by installing modules
+> * MagiskBoot: The most complete tool for unpacking and repacking Android boot images
+> * Zygisk: Run code in every Android applications' processes
+"""
+
+[[projects]]
+name = "MindTheGapps"
+url = "https://wiki.lineageos.org/gapps/"
+category = "android"
+license = "open_source"
+platforms = ["android"]
+summary = "第三方 Google Apps (GApps) 刷入包。"
+details = """
+> Google apps are the proprietary Google-branded applications that come pre-installed with most Android devices, such as the Play Store, Gmail, Maps, etc. Due to licensing restrictions, these apps cannot come pre-installed with LineageOS and must be installed separately. The Google apps are not required to boot or run LineageOS, however many users find them beneficial to take full advantage of the Android ecosystem.
+>
+> These apps have been packaged by developers independent of LineageOS, and download links have been provided for your convenience only. It is possible to perform a “backup” of the Google apps on your device and then “restore” them, but this does take additional steps which are not covered here.
+>
+> The Google apps packages are **not supported** in any way by LineageOS.
+>
+> source: [Google apps - LineageOS Wiki](https://wiki.lineageos.org/gapps)
+"""
+
+[[projects]]
+name = "motorola_flash_xml"
+url = "https://gitlab.com/ThomasHastings/motorola_flash_xml"
+category = "android"
+license = "open_source"
+platforms = ["windows", "macos", "linux"]
+summary = "将 Motorola servicefile.xml 转换为 fastboot 刷机脚本。"
+details = """
+> This is a tool that creates a fastboot script from a Motorola servicefile.xml file.
+> The original idea comes from [RootJunky on GitHub](https://github.com/rootjunky/Motorola-XML-To-Batch-Script), but it seemed not to work for my Edge 20 Pro. The fastboot-related files are taken from that repo.
+"""
+
+[[projects]]
+name = "Neo Store"
+url = "https://github.com/NeoApplications/Neo-Store/releases/latest"
+category = "android"
+license = "open_source"
+platforms = ["android"]
+summary = "现代化且功能丰富的 F-Droid 客户端。"
+details = """
+> The modern and feature-rich F-Droid client for everyone!
+"""
+
+[[projects]]
+name = "NetMonster"
+url = "https://play.google.com/store/apps/details?id=cz.mroczis.netmonster"
+category = "android"
+license = "closed_source"
+platforms = ["android"]
+summary = "专业的移动网络基站监测工具。"
+details = """
+> NetMonster collects, shows and stores information about nearby cell towers. Each tower has its unique set of identifiers and NetMonster will show you them. In select areas and countries precise locations are available.
+>
+> NetMonster is based on open-source library [NetMonster Core](https://github.com/mroczis/netmonster-core).
+"""
+
+[[projects]]
+name = "NETworkManager"
+url = "https://github.com/BornToBeRoot/NETworkManager/releases/latest"
+category = "tools"
+license = "open_source"
+platforms = ["windows"]
+summary = "功能强大的 Windows 网络管理与故障排查工具集。"
+details = """
+> A powerful tool for managing networks and troubleshoot network problems.
+"""
+
+[[projects]]
+name = "Obtainium"
+url = "https://github.com/ImranR98/Obtainium/releases/latest"
+category = "android"
+license = "open_source"
+platforms = ["android"]
+summary = "直接从 GitHub/GitLab 获取应用更新，脱离应用商店。"
+details = """
+> Obtainium allows you to install and update apps directly from their releases pages, and receive notifications when new releases are made available.
+"""
+
+[[projects]]
+name = "payload-dumper-go"
+url = "https://github.com/ssut/payload-dumper-go/releases/latest"
+category = "android"
+license = "open_source"
+platforms = ["windows", "macos", "linux"]
+summary = "使用 Go 编写的 Android OTA payload 提取工具。"
+details = """
+> An android OTA payload dumper written in Go.
+"""
+
+[[projects]]
+name = "rescuezilla"
+url = "https://github.com/rescuezilla/rescuezilla/releases/latest"
+category = "tools"
+license = "open_source"
+platforms = ["linux"]
+summary = "系统恢复瑞士军刀，完全兼容 Clonezilla 的图形化磁盘克隆与镜像工具。"
+details = """
+> Rescuezilla is an easy-to-use disk cloning and imaging application that's fully compatible with Clonezilla — the industry-standard trusted by tens of millions.
+>
+> Disk imaging is the process of making a backup of your computer's hard drive which is managed as files stored on an external hard drive, and 'disk cloning' is the process of making a direct copy without needing a third drive for temporary storage.
+"""
+
+[[projects]]
+name = "RustDesk"
+url = "https://github.com/rustdesk/rustdesk/releases/latest"
+category = "tools"
+license = "open_source"
+platforms = ["windows", "macos", "linux", "android", "ios"]
+summary = "开源远程桌面软件，支持自建服务器，TeamViewer 替代品。"
+details = """
+> An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
+"""
+
+[[projects]]
+name = "SquirrelDisk"
+url = "https://github.com/adileo/squirreldisk/releases/latest"
+category = "tools"
+license = "open_source"
+platforms = ["windows", "macos", "linux"]
+summary = "使用 Rust+Tauri 开发的磁盘空间分析工具。"
+details = """
+> The easiest open source app you will ever use to detect huge files. Built with Rust + React (Tauri).
+>
+> Squirreldisk is an open source alternative to softwares like: WinDirStat, WizTree, TreeSize and DaisyDisk.
+"""
+
+[[projects]]
+name = "Stylus"
+url = "https://github.com/openstyles/stylus#releases"
+category = "browser"
+license = "open_source"
+platforms = ["browser"]
+summary = "开源用户样式管理器，为任意网站安装自定义主题与样式。"
+details = """
+> Redesign the web with Stylus, a user-style manager. Stylus allows you to easily install themes and skins for many popular sites.
+
+* CSDN - 纯净版 by [otisqzhang](https://uso.kkx.one/style/183456)
+* 纯净版 CSDN by [codog-in-github](https://userstyles.world/style/4261/csdn)
+"""
+
+[[projects]]
+name = "Tabby"
+url = "https://github.com/Eugeny/tabby/releases/latest"
+category = "tools"
+license = "open_source"
+platforms = ["windows", "macos", "linux"]
+summary = "极具现代感的终端仿真器、SSH 及串口客户端。"
+details = """
+> Tabby (formerly Terminus) is a highly configurable terminal emulator, SSH and serial client for Windows, macOS and Linux.
+"""
+
+[[projects]]
+name = "URLCheck"
+url = "https://github.com/TrianguloY/URLCheck/releases/latest"
+category = "android"
+license = "open_source"
+platforms = ["android"]
+summary = "链接跳转清理器，自动移除追踪参数和 aff 链接。"
+details = """
+> URLCheck acts as an amazingly customizable and powerful intermediary when opening url links, allowing, among other things: to remove trackers, affiliate links, unnecessary elements, check Hosts, facilitating link holding and sharing, protecting against certain phishing techniques and many more...
+"""
+
+[[projects]]
+name = "Vernet"
+url = "https://github.com/osociety/vernet"
+category = "android"
+license = "open_source"
+platforms = ["android", "windows", "macos", "linux"]
+summary = "开源局域网设备扫描、网络分析与监控工具。"
+details = """
+> Vernet - Network Analyzer and Monitoring Tool
+"""
+
+[[projects]]
+name = "Violentmonkey"
+url = "https://github.com/violentmonkey/violentmonkey"
+category = "browser"
+license = "open_source"
+platforms = ["browser"]
+summary = "支持 WebExtensions 浏览器的开源用户脚本管理器。"
+details = """
+> Violentmonkey provides userscripts support for browsers. It works on browsers with WebExtensions support.
+
+* Custom aliyundrive by [invobzvr](https://cdn.jsdelivr.net/gh/invobzvr/invotoys.js@master/aliyundrive/source.user.js)
+"""
+
+[[projects]]
+name = "VPN Hotspot"
+url = "https://codeberg.org/zinga/VPNHotspot"
+category = "android"
+license = "open_source"
+platforms = ["android"]
+summary = "通过热点或中继共享 Android 设备的 VPN 连接（需要 Root）。"
+details = """
+> Connecting things to your VPN made simple. Share your VPN connection over hotspot or repeater. (**root required**)
+"""
+
+[[projects]]
+name = "WiFiAnalyzer"
+url = "https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer/releases/latest"
+category = "android"
+license = "open_source"
+platforms = ["android"]
+summary = "Wi-Fi 网络状态分析、信号强度检测与拥挤信道排查工具。"
+details = """
+> Optimize your WiFi network, by checking WiFi network status, signal strength and identifying crowded channels using WiFiAnalyzer.
+"""
+
+[[projects]]
+name = "zstd"
+url = "https://github.com/facebook/zstd"
+category = "cli"
+license = "open_source"
+platforms = ["windows", "macos", "linux"]
+summary = "高速实时无损压缩算法与命令行工具。"
+details = """
+> Zstandard, or `zstd` as short version, is a fast lossless compression algorithm, targeting real-time compression scenarios at zlib-level and better compression ratios. It's backed by a very fast entropy stage, provided by [Huff0 and FSE library](https://github.com/Cyan4973/FiniteStateEntropy).
+
+demo:
+
+```bash
+# Use the -v (verbose) option to see detailed output about zstd’s progress as it compresses your file(s).
+tar -I 'zstd -v' -cvf example.tar.zst example/
+
+# To decompress a tar archive with the .tar.zst file extension, use the following command syntax.
+tar -I zstd -xvf example.tar.zst
+```
+"""
