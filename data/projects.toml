@@ -539,3 +539,15 @@ tar -I 'zstd -v' -cvf example.tar.zst example/
 tar -I zstd -xvf example.tar.zst
 ```
 """
+
+[[projects]]
+name = "Rayburst"
+url = "https://github.com/AnInsomniacy/rayburst/releases/latest"
+category = "media"
+license = "open_source"
+platforms = ["windows", "macos", "linux"]
+summary = "Redefining the open-source download manager"
+details = """
+> [!NOTE]
+> Rayburst uses [Aria2 Next](https://github.com/AnInsomniacy/aria2-next) as its download engine, a maintained aria2 fork that preserves the original interfaces while fixing long-standing issues, moving to CMake, adding native ED2K and HLS/DASH support, and updating modern dependencies.
+"""
